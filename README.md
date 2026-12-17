@@ -4,14 +4,18 @@ Small apps and free, open-source AI skills, made in Colorado by Lorch Labs LLC.
 
 **Skills** (work with Claude, ChatGPT, Codex, Cursor, GitHub Copilot and Gemini CLI):
 
-| Skill | What it does |
-|---|---|
-| [backcountry-trip-planner](https://github.com/LorchZachery/backcountry-trip-planner) | Hiking time calculator from your GPX (Naismith, Tobler, Munter), turnaround before sunset, NWS weather, avalanche forecast, gear list and a trip plan to leave at home. |
-| [gpx-file-fixer](https://github.com/LorchZachery/gpx-file-fixer) | Merge GPX files, convert FIT, KML, KMZ, TCX and GeoJSON to GPX, reduce points, add elevation, trim, split, remove GPS spikes and strip personal data. |
-| [printable-topo-map](https://github.com/LorchZachery/printable-topo-map) | Turn a GPX, KML or GeoJSON route into a print-ready PDF topo map with contours, shaded relief, your track, a UTM grid and scale bars on Letter or A4. |
-| [app-store-age-verification](https://github.com/LorchZachery/app-store-age-verification) | US app store age verification laws (Texas SB 2420, Utah, Louisiana, Alabama, California AB 1043) with iOS Declared Age Range and Play Age Signals code and a repo scanner. |
-| [app-business-review](https://github.com/LorchZachery/app-business-review) | Pre-launch review of your app: privacy labels, App Store and Google Play rejection risks, LLC setup and hosting costs. |
-| [android-developer-verification](https://github.com/LorchZachery/android-developer-verification) | Android developer verification: finds every package name and SHA-256 signing fingerprint your app ships, picks Play Console or the Android Developer Console, and gives a registration checklist with the 2026-2027 deadlines. |
+| Skill | What it does | Code |
+|---|---|---|
+| [wrapped-anything](https://lorchlabs.com/skills/wrapped-anything) | A Spotify Wrapped style recap for almost any app from its data download: Netflix, YouTube, Strava, Tinder, Instagram, TikTok, WhatsApp, Discord, any CSV. Story cards and a story video. | [GitHub](https://github.com/LorchZachery/wrapped-anything) |
+| [spotify-all-time-stats](https://lorchlabs.com/skills/spotify-all-time-stats) | Spotify all-time stats from your data download: Wrapped for all time or any year, top songs and artists, play counts and a shareable page. | [GitHub](https://github.com/LorchZachery/spotify-all-time-stats) |
+| [photo-date-fixer](https://lorchlabs.com/skills/photo-date-fixer) | Restore Google Takeout photo dates, fix wrong WhatsApp and phone photo dates, shift or set the date taken, organize photos by date and find duplicates. | [GitHub](https://github.com/LorchZachery/photo-date-fixer) |
+| [vcf-contacts-converter](https://lorchlabs.com/skills/vcf-contacts-converter) | Convert CSV or Excel to VCF and VCF to CSV, including Google and Outlook CSV; merge duplicate contacts, split and fix contact files. | [GitHub](https://github.com/LorchZachery/vcf-contacts-converter) |
+| [backcountry-trip-planner](https://lorchlabs.com/skills/backcountry-trip-planner) | Hiking time calculator from your GPX (Naismith, Tobler, Munter), turnaround before sunset, NWS weather, avalanche forecast, gear list and a trip plan to leave at home. | [GitHub](https://github.com/LorchZachery/backcountry-trip-planner) |
+| [gpx-file-fixer](https://lorchlabs.com/skills/gpx-file-fixer) | Merge GPX files, convert FIT, KML, KMZ, TCX and GeoJSON to GPX, reduce points, add elevation, trim, split, remove GPS spikes and strip personal data. | [GitHub](https://github.com/LorchZachery/gpx-file-fixer) |
+| [printable-topo-map](https://lorchlabs.com/skills/printable-topo-map) | Turn a GPX, KML or GeoJSON route into a print-ready PDF topo map with contours, shaded relief, your track, a UTM grid and scale bars on Letter or A4. | [GitHub](https://github.com/LorchZachery/printable-topo-map) |
+| [app-store-age-verification](https://lorchlabs.com/skills/app-store-age-verification) | US app store age verification laws (Texas SB 2420, Utah, Louisiana, Alabama, California AB 1043) with iOS Declared Age Range and Play Age Signals code and a repo scanner. | [GitHub](https://github.com/LorchZachery/app-store-age-verification) |
+| [app-business-review](https://lorchlabs.com/skills/app-business-review) | Pre-launch review of your app: privacy labels, App Store and Google Play rejection risks, LLC setup and hosting costs. | [GitHub](https://github.com/LorchZachery/app-business-review) |
+| [android-developer-verification](https://lorchlabs.com/skills/android-developer-verification) | Android developer verification: finds every package name and SHA-256 signing fingerprint your app ships, picks Play Console or the Android Developer Console, and gives a registration checklist with the 2026-2027 deadlines. | [GitHub](https://github.com/LorchZachery/android-developer-verification) |
 
 Install any of them with `npx skills add LorchZachery/<skill>`, or see [lorchlabs.com/skills](https://lorchlabs.com/skills/).
 
